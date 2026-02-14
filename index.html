@@ -1,40 +1,13 @@
-<head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-	<meta name="theme-color" content="#000000">
-	<!--
-      manifest.json provides metadata used when your web app is added to the
-      homescreen on Android. See https://developers.google.com/web/fundamentals/engage-and-retain/web-app-manifest/
-    -->
-	
-	
-	<!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
-
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-	<title>React App</title>
-</head>
-
-<body>
-	<noscript>
-		You need to enable JavaScript to run this app.
-	</noscript>
-	<div id="root"></div>
-	<!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
-
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
-
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
-
-
-<script type="module" src="/src/index.jsx"></script></body>
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>FitCoach Hub - Home</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header><div class="container nav"><a class="brand" href="index.html">FitCoach Hub</a><button id="menuBtn" class="menu-btn">☰</button><div id="navMenu" class="nav-menu"><nav class="nav-links"><a href="index.html">Home</a><a href="coaches.html">Coaches</a><a href="#how">How it Works</a><a href="contact.html">Contact</a><a data-nav="dashboard" class="hidden" href="#">Dashboard</a></nav><div data-auth-area class="nav-links"></div><button id="themeToggle" class="btn ghost small">🌓</button></div></div></header>
+<main>
+<section class="container hero"><div><h1>Transform your health with elite coaching.</h1><p class="muted">Connect with certified professionals in nutrition, fitness, and holistic health coaching tailored to your goals.</p><div style="display:flex;gap:.8rem;flex-wrap:wrap"><a class="btn primary" href="coaches.html">Find a Coach</a><a class="btn secondary" href="register.html">Become a Coach</a></div></div><div class="hero-panel"><h3>Why members choose us</h3><ul><li>Verified experts</li><li>Personal plans</li><li>Progress dashboards</li><li>Flexible online sessions</li></ul></div></section>
+<section class="section container"><h2 class="section-title">Explore categories</h2><div id="categories" class="grid grid-3"></div></section>
+<section id="how" class="section container"><h2 class="section-title">How it works</h2><div class="grid grid-3"><div class="card"><h3>1. Discover</h3><p class="muted">Search and filter coaches by specialty, goals, language, and budget.</p></div><div class="card"><h3>2. Book</h3><p class="muted">Pick a package and reserve a time slot that fits your schedule.</p></div><div class="card"><h3>3. Achieve</h3><p class="muted">Track progress and stay accountable with your dashboard.</p></div></div></section>
+<section class="section container"><h2 class="section-title">Featured coaches</h2><div id="featuredCoaches" class="grid grid-4"></div></section>
+<section class="section container"><h2 class="section-title">Testimonials</h2><div id="testimonials" class="grid grid-3"></div></section>
+<section class="section container"><div class="card"><h2>Join our newsletter</h2><form id="newsletterForm" class="form-grid" style="grid-template-columns:1fr auto"><div><label for="newsEmail">Email</label><input id="newsEmail" type="email" required placeholder="you@example.com"></div><button class="btn primary" style="align-self:end">Subscribe</button></form></div></section>
+</main>
+<footer class="footer"><div class="container footer-grid"><div><h4>FitCoach Hub</h4><p class="muted">Premium online coaching marketplace.</p></div><div><h4>Quick Links</h4><a href="coaches.html">Coaches</a><br><a href="contact.html">Contact</a></div><div><h4>Legal</h4><a href="privacy.html">Privacy</a><br><a href="terms.html">Terms</a></div></div></footer>
+<script src="js/data.js"></script><script src="js/app.js"></script><script src="js/home.js"></script>
+</body></html>
